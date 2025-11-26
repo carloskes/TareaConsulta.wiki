@@ -10,6 +10,7 @@ a y
 𝑏
 b. Con esto, la función aplica directamente la fórmula de Simpson para aproximar el valor de una integral definida.
 
+### DESARROLLO
 Luego usé esa misma función para calcular las integrales que pedía el ejercicio. Para cada una definí la función 
 𝑓
 (
